@@ -1,0 +1,49 @@
+/* ── Fonts ──────────────────────────────────────────────────────────────── */
+@import '@fontsource-variable/syne';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+/* ── Tailwind v4 ────────────────────────────────────────────────────────── */
+@import 'tailwindcss';
+@config '../../tailwind.config.ts';
+
+/* ── Raw CSS custom properties ──────────────────────────────────────────── *
+ * These mirror tailwind.config.ts so React Flow internals and any          *
+ * non-Tailwind code can consume them via var(--color-*).                   *
+ * ──────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Palette */
+  --color-canvas:         #0A0E14;
+  --color-surface:        #111827;
+  --color-overlay:        #1E293B;
+  --color-accent:         #38BDF8;
+  --color-muted:          #94A3B8;
+
+  /* Semantic */
+  --color-danger:         #F43F5E;
+  --color-warning:        #F59E0B;
+  --color-success:        #34D399;
+
+  /* Foreground */
+  --color-text-primary:   #F1F5F9;
+  --color-text-muted:     #94A3B8;
+
+  /* Typography */
+  --font-sans:            'Syne Variable', 'Syne', system-ui, sans-serif;
+  --font-mono:            'JetBrains Mono', ui-monospace, monospace;
+
+  /* Node elevation — consumed directly in React Flow node styles */
+  --shadow-node:          0 0 0 1px #1E293B, 0 4px 24px rgba(0,0,0,0.4);
+  --shadow-node-hover:    0 0 0 1px rgba(56,189,248,0.4), 0 4px 24px rgba(0,0,0,0.4);
+  --shadow-node-selected: 0 0 0 2px #38BDF8;
+
+  /* Animation durations — only what the brief §5 lists */
+  --duration-ring:          120ms;   /* selection ring opacity */
+  --duration-hover:         150ms;   /* node scale transform */
+  --duration-toast:         200ms;   /* toast slide-in */
+  --duration-count-up:      600ms;   /* metric number update */
+  --duration-edge-flow:   1500ms;   /* dash offset loop */
+  --duration-alert-pulse: 2000ms;   /* AlertNode dot opacity */
+  --duration-error-shake:  400ms;   /* translateX shake */
+  --duration-connection:   300ms;   /* spring settle */
+}
